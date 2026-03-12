@@ -7,19 +7,26 @@ import { fileURLToPath } from 'url';
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 const app = express();
-const PORT = 5000;
 
-app.use(cors());
+// Railway menyediakan PORT secara dinamis, jika lokal gunakan 5000
+const PORT = process.env.PORT || 5000;
+
+// --- 1. CONFIGURATION CORS (PENTING!) ---
+app.use(cors({
+  origin: '*', // Izinkan semua untuk tahap development, atau ganti ke URL Netlify-mu
+  methods: ['GET', 'POST'],
+  credentials: true
+}));
 app.use(express.json());
 
 let dictionaryData = {};
 
-// Penyeragaman teks untuk pencarian akurat
 function normalizeText(text) {
   if (!text) return '';
   return text.toString().toLowerCase().trim();
 }
 
+// --- 2. ENGINE LOAD DATABASE ---
 const loadDictionary = () => {
   try {
     const dataDir = path.join(__dirname, 'database_json');
@@ -37,7 +44,7 @@ const loadDictionary = () => {
     files.forEach(file => {
       const filePath = path.join(dataDir, file);
       if (fs.existsSync(filePath)) {
-        console.log(`📖 Lexa by Anna sedang memproses: ${file}...`);
+        console.log(`📖 Lexa System memproses: ${file}...`);
         const raw = fs.readFileSync(filePath, 'utf-8');
         const jsonData = JSON.parse(raw);
 
@@ -48,21 +55,12 @@ const loadDictionary = () => {
           let definitions = [];
           let types = [];
 
-          // 1. Logika Deep-Parsing KBBI (Membongkar submakna & deskripsi)
           if (entryRoot.data && Array.isArray(entryRoot.data.entri)) {
             entryRoot.data.entri.forEach(e => {
               if (Array.isArray(e.makna)) {
                 e.makna.forEach(m => {
-                  // Tambah dari submakna (Format Array di JSON kamu)
-                  if (Array.isArray(m.submakna)) {
-                    definitions.push(...m.submakna);
-                  }
-                  // Tambah dari deskripsi (Format String)
-                  if (m.deskripsi && m.deskripsi !== "-") {
-                    definitions.push(m.deskripsi);
-                  }
-
-                  // Ambil Kelas Kata (Nomina, Verba, dll) untuk Filter UI
+                  if (Array.isArray(m.submakna)) definitions.push(...m.submakna);
+                  if (m.deskripsi && m.deskripsi !== "-") definitions.push(m.deskripsi);
                   if (Array.isArray(m.kelas)) {
                     m.kelas.forEach(k => {
                       if (k.nama) types.push(k.nama);
@@ -74,16 +72,15 @@ const loadDictionary = () => {
             });
           }
 
-          // 2. Logika Tambahan untuk Slang & Format Simple
           const fallbackDef = entryRoot.definisi || entryRoot.definition || entryRoot.arti;
           if (fallbackDef) {
             if (Array.isArray(fallbackDef)) definitions.push(...fallbackDef);
             else definitions.push(fallbackDef);
           }
+          
           const fallbackType = entryRoot.type || entryRoot.jenis_kata || (file.includes('slang') ? 'Slang' : null);
           if (fallbackType) types.push(fallbackType);
 
-          // 3. Simpan & Merge (Prinsip Menambah)
           if (definitions.length > 0) {
             const cleanDefs = [...new Set(definitions)];
             const cleanTypes = [...new Set(types)];
@@ -96,7 +93,6 @@ const loadDictionary = () => {
               };
               totalCounter++;
             } else {
-              // Jika kata dobel di file berbeda, kita tambah definisinya, bukan ditimpa
               tempStorage[normKey].definitions = [...new Set([...tempStorage[normKey].definitions, ...cleanDefs])];
               tempStorage[normKey].types = [...new Set([...tempStorage[normKey].types, ...cleanTypes])];
             }
@@ -106,47 +102,54 @@ const loadDictionary = () => {
     });
 
     dictionaryData = tempStorage;
-    console.log(`✅ LEXA ENGINE READY: ${totalCounter.toLocaleString()} KATA UNIK BERHASIL DIIMPOR.`);
+    console.log(`✅ LEXA ENGINE READY: ${totalCounter.toLocaleString()} KATA.`);
   } catch (err) {
-    console.error("❌ Anna menemukan error saat loading:", err);
+    console.error("❌ Error saat loading database:", err);
   }
 };
 
-// --- ENDPOINTS ---
+// --- 3. ENDPOINTS (OPTIMIZED FOR LIVE SEARCH) ---
 
-// Search dengan dukungan Filter Tipe dari UI
+// Endpoint Live Suggestion: Ketik 'a' muncul semua 'a...'
 app.get('/api/search', (req, res) => {
   const q = normalizeText(req.query.q);
-  const typeFilter = req.query.type;
+  if (!q) return res.json([]);
 
-  let keys = Object.keys(dictionaryData);
+  // Mencari kata yang berawalan dari input 'q'
+  const matches = Object.keys(dictionaryData)
+    .filter(key => key.startsWith(q))
+    .slice(0, 15) // Batasi 15 hasil agar hemat bandwidth & UI rapi
+    .map(key => ({
+      word: dictionaryData[key].word,
+      type: dictionaryData[key].types[0] || 'Umum'
+    }));
 
-  if (q) {
-    keys = keys.filter(key => key.startsWith(q));
-  }
-
-  if (typeFilter && typeFilter !== 'Semua Tipe') {
-    keys = keys.filter(key =>
-      dictionaryData[key].types.some(t => t.toLowerCase() === typeFilter.toLowerCase())
-    );
-  }
-
-  const results = keys.slice(0, 20).map(key => dictionaryData[key].word);
-  res.json(results);
+  res.json(matches);
 });
 
 // Detail Kata
 app.get('/api/kamus/:kata', (req, res) => {
   const target = normalizeText(req.params.kata);
   const result = dictionaryData[target];
-  if (result) res.json({ success: true, data: result });
-  else res.status(404).json({ success: false, message: "Kata tidak ditemukan." });
+  if (result) {
+    res.json({ success: true, data: result });
+  } else {
+    res.status(404).json({ success: false, message: "Kata tidak ditemukan." });
+  }
 });
 
-// Statistik untuk Footer
+// Statistik Engine
 app.get('/api/stats', (req, res) => {
-  res.json({ success: true, count: Object.keys(dictionaryData).length });
+  res.json({ 
+    success: true, 
+    count: Object.keys(dictionaryData).length,
+    status: "Active",
+    operator: "Anna" 
+  });
 });
+
+// Health Check untuk Railway
+app.get('/', (req, res) => res.send("Lexa Engine Backend is Running Online."));
 
 loadDictionary();
-app.listen(PORT, () => console.log(`🚀 Lexa Server by Anna Aktif di http://localhost:${PORT}`));
+app.listen(PORT, '0.0.0.0', () => console.log(`🚀 Server Aktif pada Port ${PORT}`));
