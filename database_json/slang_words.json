@@ -1,0 +1,542 @@
+{
+    "yntkts": {
+        "word": "yntkts",
+        "definition": "Yo ndak tau kok tanya saya. Kalimat ikonik yang sering dijadikan meme untuk menjawab pertanyaan yang tidak diketahui atau malas dijawab.",
+        "type": "Meme/Singkatan"
+    },
+    "coy": {
+        "word": "coy",
+        "definition": "Panggilan akrab untuk teman, mirip dengan 'bro' atau 'guys'. Berasal dari dialek Jakarta.",
+        "type": "Slang/Sapaan"
+    },
+    "cihuy": {
+        "word": "cihuy",
+        "definition": "Seruan ekspresi kegembiraan, kesenangan, atau saat melihat sesuatu yang asyik.",
+        "type": "Slang/Ekspresi"
+    },
+    "mager": {
+        "word": "mager",
+        "definition": "Males Gerak. Kondisi enggan melakukan aktivitas apa pun.",
+        "type": "Singkatan"
+    },
+    "fomo": {
+        "word": "fomo",
+        "definition": "Fear of Missing Out. Takut ketinggalan tren atau momen yang lagi ramai di media sosial.",
+        "type": "Istilah Internet"
+    },
+    "palkor": {
+        "word": "palkor",
+        "definition": "Kepala Korengan. Istilah untuk orang yang banyak bicara tapi tidak ada buktinya (omong kosong).",
+        "type": "Slang"
+    },
+    "gercep": {
+        "word": "gercep",
+        "definition": "Gerak Cepat. Melakukan sesuatu dengan sangat responsif dan tidak menunda-nunda.",
+        "type": "Singkatan"
+    },
+    "baper": {
+        "word": "baper",
+        "definition": "Bawa Perasaan. Kondisi di mana seseorang terlalu memasukkan kata-kata atau kejadian ke dalam hati.",
+        "type": "Singkatan"
+    },
+    "gabut": {
+        "word": "gabut",
+        "definition": "Gaji Buta. Digunakan untuk menggambarkan kondisi saat seseorang tidak punya kegiatan dan merasa bosan.",
+        "type": "Singkatan"
+    },
+    "salty": {
+        "word": "salty",
+        "definition": "Kondisi kesal, tersinggung, atau merasa 'asin' hati karena suatu hal.",
+        "type": "Slang Inggris/Internet"
+    },
+    "rizz": {
+        "word": "rizz",
+        "definition": "Singkatan dari 'Charisma'. Kemampuan seseorang untuk menarik perhatian atau menggoda lawan jenis.",
+        "type": "Slang Modern"
+    },
+    "skibidi": {
+        "word": "skibidi",
+        "definition": "Istilah dari meme internet yang seringkali tidak memiliki arti spesifik, namun sering diasosiasikan dengan hal yang aneh atau buruk (Gen Alpha slang).",
+        "type": "Meme/Gen Alpha"
+    },
+    "gyatt": {
+        "word": "gyatt",
+        "definition": "Seruan yang digunakan saat melihat seseorang dengan bentuk tubuh yang mencolok.",
+        "type": "Slang Modern"
+    },
+    "sepuh": {
+        "word": "sepuh",
+        "definition": "Panggilan untuk orang yang sudah sangat ahli atau berpengalaman di suatu bidang. Biasanya digunakan untuk merendah (low profile).",
+        "type": "Slang/Kiasan"
+    },
+    "pake nanya": {
+        "word": "pake nanya",
+        "definition": "Ungkapan sarkas untuk menjawab pertanyaan yang jawabannya sudah sangat jelas.",
+        "type": "Meme/Slang"
+    },
+    "luber": {
+        "word": "luber",
+        "definition": "Lucu Banget. Digunakan sebagai reaksi terhadap sesuatu yang sangat menghibur.",
+        "type": "Singkatan"
+    },
+    "amadiketu": {
+        "word": "amadiketu",
+        "definition": "Plesetan dari 'I'm addicted to'. Sering digunakan sebagai backsound meme atau ungkapan saat seseorang sangat menyukai sesuatu sampai ketagihan.",
+        "type": "Slang/Meme"
+    },
+    "p m": {
+        "word": "p m",
+        "definition": "Pilihan Mas. Istilah yang sering digunakan untuk menunjukkan sesuatu yang dipilih atau disukai oleh seseorang secara spesifik.",
+        "type": "Slang Internet"
+    },
+    "mulyono": {
+        "word": "mulyono",
+        "definition": "Nama kecil Presiden Jokowi yang belakangan ramai digunakan kembali oleh netizen sebagai simbol atau bahasa kiasan dalam konteks sosial-politik.",
+        "type": "Viral/Nama"
+    },
+    "fufufafa": {
+        "word": "fufufafa",
+        "definition": "Nama akun legendaris di situs Kaskus yang viral karena komentar-komentar lamanya yang kontroversial.",
+        "type": "Viral/Internet"
+    },
+    "aura": {
+        "word": "aura",
+        "definition": "Sistem penilaian gaya atau karisma. Misal: '-1000 aura' jika melakukan hal memalukan, atau '+1000 aura' jika sangat keren.",
+        "type": "Slang Modern"
+    },
+    "ang ang ang": {
+        "word": "ang ang ang",
+        "definition": "Tiruan bunyi tawa yang unik, biasanya digunakan untuk menunjukkan reaksi geli atau lucu yang absurd.",
+        "type": "Slang/Ekspresi"
+    },
+    "sigma": {
+        "word": "sigma",
+        "definition": "Istilah untuk orang yang mandiri, keren, dan tidak butuh validasi. Sering diasosiasikan dengan wajah 'mogging'.",
+        "type": "Meme/Gen Alpha"
+    },
+    "mogging": {
+        "word": "mogging",
+        "definition": "Tindakan terlihat lebih superior secara visual dibandingkan orang lain di sekitarnya.",
+        "type": "Slang Modern"
+    },
+    "raw": {
+        "word": "raw",
+        "definition": "Sesuatu yang murni, jujur, atau sangat keren tanpa dibuat-buat.",
+        "type": "Slang Inggris"
+    },
+    "slebew": {
+        "word": "slebew",
+        "definition": "Kata slang yang tidak punya arti pasti, sering digunakan sebagai seruan untuk hal yang dianggap seru atau berbau dewasa.",
+        "type": "Slang/Viral"
+    },
+    "bjir": {
+        "word": "bjir",
+        "definition": "Plesetan dari 'Anjir'. Ekspresi terkejut atau heran yang terdengar lebih santai.",
+        "type": "Slang"
+    },
+    "ygy": {
+        "word": "ygy",
+        "definition": "Ya Guys Ya. Digunakan sebagai penutup kalimat untuk mendapatkan persetujuan dari pendengar.",
+        "type": "Singkatan"
+    },
+    "tbl": {
+        "word": "tbl",
+        "definition": "Takut Banget Loh. Ungkapan rasa takut atau ngeri yang dilebih-lebihkan untuk tujuan bercanda.",
+        "type": "Singkatan/Viral"
+    },
+    "mewing": {
+        "word": "mewing",
+        "definition": "Gerakan lidah untuk mempertegas garis rahang. Sering dipakai untuk menghindari bicara saat direkam.",
+        "type": "Tren/Slang"
+    },
+    "shikanoko": {
+        "word": "shikanoko",
+        "definition": "Referensi dari lagu anime yang sangat viral dan catchy, sering digunakan untuk konten-konten absurd.",
+        "type": "Meme/Anime"
+    },
+    "femes": {
+        "word": "femes",
+        "definition": "Plesetan dari kata 'Famous'. Sebutan untuk orang yang terkenal atau memiliki banyak pengikut di media sosial.",
+        "type": "Slang"
+    },
+    "jujurly": {
+        "word": "jujurly",
+        "definition": "Campuran bahasa Indonesia 'Jujur' dan bahasa Inggris '-ly'. Digunakan untuk mengawali pernyataan yang jujur atau pengakuan.",
+        "type": "Bahasa Jaksel"
+    },
+    "literally": {
+        "word": "literally",
+        "definition": "Artinya 'secara harfiah'. Sering digunakan anak Jaksel sebagai kata penegas dalam sebuah kalimat.",
+        "type": "Bahasa Jaksel"
+    },
+    "healing": {
+        "word": "healing",
+        "definition": "Awalnya berarti penyembuhan luka batin, namun bergeser menjadi istilah untuk jalan-jalan atau liburan singkat untuk melepas penat.",
+        "type": "Slang Modern"
+    },
+    "cewek kue": {
+        "word": "cewek kue",
+        "definition": "Sebutan untuk perempuan yang hobi memakai outfit dengan warna-warna cerah atau warna-warni seperti kue.",
+        "type": "Istilah Viral"
+    },
+    "cewek mamba": {
+        "word": "cewek mamba",
+        "definition": "Sebutan untuk perempuan yang senang memakai pakaian serba hitam, memberikan kesan minimalis dan keren.",
+        "type": "Istilah Viral"
+    },
+    "salting": {
+        "word": "salting",
+        "definition": "Salah Tingkah. Kondisi di mana seseorang merasa gugup atau malu-malu karena dipuji atau bertemu orang yang disukai.",
+        "type": "Singkatan"
+    },
+    "ngab": {
+        "word": "ngab",
+        "definition": "Kebalikan dari kata 'Bang'. Panggilan akrab untuk laki-laki.",
+        "type": "Slang/Plesetan"
+    },
+    "sabi": {
+        "word": "sabi",
+        "definition": "Kebalikan dari kata 'Bisa'. Digunakan untuk menyatakan persetujuan atau kesanggupan.",
+        "type": "Slang/Plesetan"
+    },
+    "kuy": {
+        "word": "kuy",
+        "definition": "Kebalikan dari kata 'Yuk'. Ajakan untuk melakukan sesuatu atau pergi ke suatu tempat.",
+        "type": "Slang/Plesetan"
+    },
+    "mikir": {
+        "word": "mikir",
+        "definition": "Sering digunakan dalam konteks meme 'Mikir!' untuk menyindir logika seseorang yang dianggap aneh.",
+        "type": "Slang"
+    },
+    "palkor": {
+        "word": "palkor",
+        "definition": "Kepala Korengan. Istilah untuk orang yang suka bicara bohong atau pemberi harapan palsu dalam transaksi jual-beli.",
+        "type": "Slang"
+    },
+    "clbk": {
+        "word": "clbk",
+        "definition": "Cinta Lama Bersemi Kembali. Kondisi di mana seseorang kembali menyukai mantan kekasihnya.",
+        "type": "Singkatan"
+    },
+    "pdkt": {
+        "word": "pdkt",
+        "definition": "Pendekatan. Tahap awal sebelum memulai hubungan asmara.",
+        "type": "Singkatan"
+    },
+    "ttm": {
+        "word": "ttm",
+        "definition": "Teman Tapi Mesra. Hubungan antara dua orang yang seperti pacaran tapi tidak memiliki ikatan resmi.",
+        "type": "Singkatan"
+    },
+    "ghosting": {
+        "word": "ghosting",
+        "definition": "Tindakan tiba-tiba memutuskan komunikasi tanpa penjelasan apa pun, seperti hantu yang menghilang.",
+        "type": "Istilah Internet"
+    },
+    "red flag": {
+        "word": "red flag",
+        "definition": "Tanda bahaya atau peringatan bahwa seseorang memiliki kepribadian yang tidak sehat dalam sebuah hubungan.",
+        "type": "Istilah Internet"
+    },
+    "masbro": {
+        "word": "masbro",
+        "definition": "Sebutan akrab untuk hewan Capybara yang terlihat sangat santai menghadapi segala situasi. Kini digunakan untuk menyapa teman yang kalem.",
+        "type": "Meme/Hewan"
+    },
+    "gwenchana": {
+        "word": "gwenchana",
+        "definition": "Berasal dari bahasa Korea yang berarti 'aku baik-baik saja'. Digunakan secara sarkas saat seseorang sebenarnya sedang tidak baik-baik saja.",
+        "type": "Meme/Istilah"
+    },
+    "alif cepmek": {
+        "word": "alif cepmek",
+        "definition": "Ikon TikTok yang terkenal dengan gaya rambut 'Cepak Mekar' dan suara khas menirukan karakter Dilan.",
+        "type": "Tokoh Viral"
+    },
+    "skibidi toilet": {
+        "word": "skibidi toilet",
+        "definition": "Seri animasi absurd tentang kepala yang muncul dari toilet. Menjadi fenomena luar biasa di kalangan Gen Alpha.",
+        "type": "Meme/Kultur"
+    },
+    "lord adi": {
+        "word": "lord adi",
+        "definition": "Peserta MasterChef Indonesia yang viral karena kemampuannya memasak dengan waktu sangat singkat dan gaya yang penuh percaya diri.",
+        "type": "Tokoh Viral"
+    },
+    "rehan": {
+        "word": "rehan",
+        "definition": "Nama fiktif dari lagu 'Begitu Syulit Melupakan Rehan' yang viral di TikTok. Digunakan untuk menggambarkan sosok pria idaman yang susah dilupakan.",
+        "type": "Meme/Viral"
+    },
+    "bjorka": {
+        "word": "bjorka",
+        "definition": "Identitas peretas (hacker) yang sempat menghebohkan Indonesia karena mengklaim telah membocorkan data-data penting pemerintahan.",
+        "type": "Tokoh/Internet"
+    },
+    "bunda corla": {
+        "word": "bunda corla",
+        "definition": "Sosok yang viral karena aksi live streaming-nya yang penuh energi, ceplas-ceplos, dan menghibur banyak orang.",
+        "type": "Tokoh Viral"
+    },
+    "pesulap merah": {
+        "word": "pesulap merah",
+        "definition": "Marcel Radhival, sosok yang viral karena hobi membongkar trik-trik perdukunan yang dianggap sebagai penipuan.",
+        "type": "Tokoh Viral"
+    },
+    "kak lina": {
+        "word": "kak lina",
+        "definition": "Referensi dari video 'Yura, aku nggak bisa Yura', menggambarkan perasaan pasrah atau menyerah pada keadaan.",
+        "type": "Meme/Tren"
+    },
+    "kodam": {
+        "word": "kodam",
+        "definition": "Istilah yang aslinya berarti makhluk halus pendamping, tapi viral sebagai tren 'cek khodam' untuk mengetahui sisi lain seseorang.",
+        "type": "Meme/Tren"
+    },
+    "jawir": {
+        "word": "jawir",
+        "definition": "Singkatan dari 'Jawa Ireng'. Awalnya istilah rasis, namun bergeser menjadi candaan internet untuk menyebut seseorang dengan logat Jawa kental.",
+        "type": "Slang/Internet"
+    },
+    "mulyono": {
+        "word": "mulyono",
+        "definition": "Nama masa kecil Presiden Jokowi yang belakangan sering dipakai netizen di X (Twitter) sebagai kata ganti atau sindiran.",
+        "type": "Tokoh/Viral"
+    },
+    "fufufafa": {
+        "word": "fufufafa",
+        "definition": "Nama akun Kaskus yang mendadak viral karena postingan-postingan lamanya yang kontroversial.",
+        "type": "Viral/Internet"
+    },
+    "windah basudara": {
+        "word": "windah basudara",
+        "definition": "YouTuber gaming favorit 'Bocil Kematian'. Terkenal dengan gimmick-gimmick lucu dan penggalangan dana sosial.",
+        "type": "Tokoh/Streamer"
+    },
+    "prik": {
+        "word": "prik",
+        "definition": "Plesetan dari kata 'Freak'. Digunakan untuk menyebut seseorang yang perilakunya aneh, ajaib, atau di luar nalar.",
+        "type": "Slang"
+    },
+    "maneh": {
+        "word": "maneh",
+        "definition": "Berasal dari bahasa Sunda yang berarti 'Kamu'. Sering digunakan dalam pergaulan sebagai sapaan akrab atau kasar tergantung konteks.",
+        "type": "Bahasa Daerah"
+    },
+    "cok": {
+        "word": "cok",
+        "definition": "Singkatan dari 'Jancok'. Kata seru khas Jawa Timuran yang bisa bermakna umpatan, sapaan akrab, atau ungkapan kaget.",
+        "type": "Bahasa Daerah"
+    },
+    "wak": {
+        "word": "wak",
+        "definition": "Panggilan akrab khas Medan atau Melayu. Biasanya digunakan untuk menyapa teman sebaya atau orang yang lebih tua secara santai.",
+        "type": "Bahasa Daerah"
+    },
+    "cemana": {
+        "word": "cemana",
+        "definition": "Dialek Medan/Melayu untuk kata 'Bagaimana'. Contoh: 'Cemana pulak kau ini!'.",
+        "type": "Bahasa Daerah"
+    },
+    "mletre": {
+        "word": "mletre",
+        "definition": "Berasal dari bahasa Jawa. Menggambarkan kondisi seseorang yang sedang di bawah pengaruh alkohol atau kondisi sangat lelah/pusing.",
+        "type": "Slang/Jawa"
+    },
+    "circle": {
+        "word": "circle",
+        "definition": "Lingkaran pertemanan yang cenderung tertutup atau eksklusif. Contoh: 'Gak masuk circle kita'.",
+        "type": "Slang Modern"
+    },
+    "valid no debat": {
+        "word": "valid no debat",
+        "definition": "Ungkapan untuk menunjukkan bahwa suatu pernyataan sangat benar dan tidak perlu diperdebatkan lagi.",
+        "type": "Istilah Internet"
+    },
+    "rawan": {
+        "word": "rawan",
+        "definition": "Sering digunakan untuk menyebut situasi yang berbahaya atau berisiko tinggi kena masalah. Contoh: 'Rawan kena razia'.",
+        "type": "Slang"
+    },
+    "reall": {
+        "word": "reall",
+        "definition": "Digunakan untuk menyetujui pendapat orang lain karena dirasa sangat sesuai dengan kenyataan (Relatable).",
+        "type": "Slang Modern"
+    },
+    "pick me": {
+        "word": "pick me",
+        "definition": "Sebutan untuk orang yang merasa dirinya berbeda dari orang lain demi mendapatkan perhatian atau validasi.",
+        "type": "Istilah Internet"
+    },
+    "pajangan": {
+        "word": "pajangan",
+        "definition": "Sarkasme untuk barang atau orang yang ada tapi tidak berfungsi atau tidak diajak bicara.",
+        "type": "Slang"
+    },
+    "modal madil": {
+        "word": "modal madil",
+        "definition": "Istilah untuk menggambarkan kondisi yang berantakan, kacau balau, atau hancur lebur.",
+        "type": "Slang"
+    },
+    "gaspol": {
+        "word": "gaspol",
+        "definition": "Semangat penuh dalam melakukan sesuatu tanpa ragu-ragu. Berasal dari istilah otomotif menekan gas secara maksimal.",
+        "type": "Slang"
+    },
+    "sok asik": {
+        "word": "sok asik",
+        "definition": "Sebutan untuk orang yang mencoba terlihat akrab atau seru tapi malah membuat orang lain merasa risih.",
+        "type": "Slang"
+    },
+    "co": {
+        "word": "co",
+        "definition": "Singkatan dari 'Check Out'. Tindakan menyelesaikan pesanan di e-commerce atau keranjang belanja online.",
+        "type": "Belanja Online"
+    },
+    "racun": {
+        "word": "racun",
+        "definition": "Istilah untuk barang yang sangat menarik dan menggoda orang lain untuk segera membelinya.",
+        "type": "Belanja Online"
+    },
+    "spill": {
+        "word": "spill",
+        "definition": "Permintaan untuk membocorkan rahasia, informasi, atau link produk tertentu. Contoh: 'Spill link-nya ngab'.",
+        "type": "Slang Sosmed"
+    },
+    "keranjang kuning": {
+        "word": "keranjang kuning",
+        "definition": "Fitur belanja di TikTok. Sering disebut dalam konten promosi untuk mengarahkan penonton ke link pembelian.",
+        "type": "Belanja Online"
+    },
+    "curcol": {
+        "word": "curcol",
+        "definition": "Curhat Colongan. Menceritakan masalah pribadi di sela-sela membicarakan hal lain yang tidak relevan.",
+        "type": "Singkatan"
+    },
+    "jastip": {
+        "word": "jastip",
+        "definition": "Jasa Titip. Layanan di mana seseorang membelikan barang untuk orang lain dengan imbalan biaya jasa.",
+        "type": "Istilah Bisnis"
+    },
+    "ansos": {
+        "word": "ansos",
+        "definition": "Anti Sosial. Sebutan untuk orang yang jarang bergaul atau lebih suka menyendiri.",
+        "type": "Singkatan"
+    },
+    "clover": {
+        "word": "clover",
+        "definition": "Simbol keberuntungan. Di internet sering dikaitkan dengan harapan agar mendapatkan keberuntungan dalam sebuah event.",
+        "type": "Meme/Kultur"
+    },
+    "p": {
+        "word": "p",
+        "definition": "Hanya satu huruf 'P' yang digunakan untuk memanggil orang (Ping) di aplikasi chat secara cepat, terkadang dianggap tidak sopan.",
+        "type": "Singkatan Chat"
+    },
+    "tc": {
+        "word": "tc",
+        "definition": "Test Call atau Test Chat. Dilakukan untuk memastikan kontak masih aktif atau sinyal sedang bagus.",
+        "type": "Singkatan Chat"
+    },
+    "pdp": {
+        "word": "pdp",
+        "definition": "Singkatan dari 'Profil De Pe' (Photo de Profil). Istilah lain untuk menyebut foto profil di aplikasi pesan.",
+        "type": "Slang"
+    },
+    "menyak-nyak": {
+        "word": "menyak-nyak",
+        "definition": "Istilah untuk orang yang banyak gaya atau bertingkah berlebihan demi menarik perhatian.",
+        "type": "Slang"
+    },
+    "bejir": {
+        "word": "bejir",
+        "definition": "Variasi lain dari 'Bjir' atau 'Anjir'. Digunakan sebagai ekspresi kaget yang lebih santai.",
+        "type": "Slang"
+    },
+    "wts": {
+        "word": "wts",
+        "definition": "Want To Sell. Digunakan di grup jual beli untuk menunjukkan barang yang ingin dijual.",
+        "type": "Istilah Jual Beli"
+    },
+    "wtb": {
+        "word": "wtb",
+        "definition": "Want To Buy. Digunakan saat seseorang sedang mencari barang tertentu untuk dibeli.",
+        "type": "Istilah Jual Beli"
+    },
+    "fyi": {
+        "word": "fyi",
+        "definition": "For Your Information. Digunakan saat ingin memberikan informasi tambahan yang mungkin berguna bagi orang lain.",
+        "type": "Singkatan Inggris"
+    },
+    "cmiiw": {
+        "word": "cmiiw",
+        "definition": "Correct Me If I'm Wrong. Digunakan saat memberikan pendapat namun tetap terbuka jika ada koreksi dari orang lain.",
+        "type": "Singkatan Inggris"
+    },
+    "imo": {
+        "word": "imo",
+        "definition": "In My Opinion. Digunakan sebelum menyampaikan pendapat pribadi agar tidak terkesan memaksakan kehendak.",
+        "type": "Singkatan Inggris"
+    },
+    "oot": {
+        "word": "oot",
+        "definition": "Out Of Topic. Digunakan ketika ingin membahas sesuatu yang tidak ada hubungannya dengan topik utama pembicaraan.",
+        "type": "Singkatan Inggris"
+    },
+    "lo-fi": {
+        "word": "lo-fi",
+        "definition": "Low Fidelity. Aliran musik santai yang sering digunakan untuk belajar atau bekerja. Identik dengan estetika retro.",
+        "type": "Istilah Musik"
+    },
+    "aesthetic": {
+        "word": "aesthetic",
+        "definition": "Segala sesuatu yang memiliki nilai keindahan atau gaya visual yang konsisten dan menarik dipandang.",
+        "type": "Slang Modern"
+    },
+    "soft selling": {
+        "word": "soft selling",
+        "definition": "Cara berjualan secara halus, biasanya dibungkus dengan cerita atau konten yang tidak terlihat seperti iklan.",
+        "type": "Istilah Bisnis"
+    },
+    "no cap": {
+        "word": "no cap",
+        "definition": "Artinya 'tidak bohong' atau 'serius'. Digunakan untuk meyakinkan orang bahwa apa yang dikatakan adalah fakta.",
+        "type": "Slang Inggris"
+    },
+    "gatekeep": {
+        "word": "gatekeep",
+        "definition": "Tindakan merahasiakan sesuatu (seperti lokasi kafe atau judul lagu) agar tidak diketahui banyak orang dan tetap eksklusif.",
+        "type": "Istilah Internet"
+    },
+    "gaslighting": {
+        "word": "gaslighting",
+        "definition": "Tindakan memanipulasi seseorang secara psikologis hingga korban meragukan ingatan atau persepsinya sendiri.",
+        "type": "Istilah Psikologi"
+    },
+    "red flag": {
+        "word": "red flag",
+        "definition": "Sinyal bahaya atau peringatan bahwa seseorang atau suatu situasi memiliki sifat yang tidak sehat/beracun.",
+        "type": "Istilah Internet"
+    },
+    "green flag": {
+        "word": "green flag",
+        "definition": "Kebalikan dari red flag. Menunjukkan sifat-sifat positif dan sehat dalam diri seseorang atau hubungan.",
+        "type": "Istilah Internet"
+    },
+    "npc": {
+        "word": "npc",
+        "definition": "Non-Player Character. Sebutan untuk orang yang perilakunya kaku, membosankan, atau hanya mengikuti arus tanpa opini pribadi.",
+        "type": "Meme/Gaming"
+    },
+    "main character energy": {
+        "word": "main character energy",
+        "definition": "Kondisi di mana seseorang menjadi pusat perhatian atau merasa hidupnya adalah sebuah film di mana dia adalah bintang utamanya.",
+        "type": "Slang Modern"
+    },
+    "deadliner": {
+        "word": "deadliner",
+        "definition": "Sebutan untuk orang yang hobi mengerjakan tugas mepet dengan waktu pengumpulan (Sistem Kebut Semalam).",
+        "type": "Slang Pelajar"
+    }
+}

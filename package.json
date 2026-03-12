@@ -1,0 +1,21 @@
+{
+  "name": "kbbi-server",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "KBBI Dictionary Server with Neumorphism UI",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
